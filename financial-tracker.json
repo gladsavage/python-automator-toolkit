@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "startDate": "2026-02-11",
+    "principal": 1000,
+    "currency": "CNY"
+  },
+  "capital": {
+    "initial": 1000,
+    "current": 1000,
+    "invested": 0,
+    "reserved": 300
+  },
+  "earnings": {
+    "today": 0,
+    "thisWeek": 0,
+    "allTime": 0
+  },
+  "devices": [
+    {
+      "id": "device-1",
+      "name": "主手机",
+      "platform": "Android",
+      "cost": 0,
+      "status": "available",
+      "platforms": [],
+      "dailyEarnings": 0
+    }
+  ],
+  "platforms": {
+    "hongguo": {
+      "name": "红果剧场",
+      "status": "abandoned",
+      "accounts": 0,
+      "dailyEarnings": 0,
+      "notes": "已放弃"
+    },
+    "zhaunzhuan": {
+      "name": "赚赚",
+      "status": "abandoned",
+      "accounts": 0,
+      "dailyEarnings": 0,
+      "notes": "已放弃"
+    },
+    "upwork": {
+      "name": "Upwork自由职业",
+      "status": "active",
+      "accounts": 1,
+      "dailyEarnings": 0,
+      "notes": "主攻方向，Python/爬虫/自动化"
+    },
+    "zhubajie": {
+      "name": "猪八戒网",
+      "status": "standby",
+      "accounts": 0,
+      "dailyEarnings": 0,
+      "notes": "备选方案"
+    }
+  },
+  "dailyLogs": [],
+  "milestones": [
+    {
+      "target": "完成首个Upwork投标",
+      "status": "in_progress",
+      "deadline": "2026-02-12"
+    },
+    {
+      "target": "收到首次Upwork回复",
+      "status": "pending",
+      "deadline": "2026-02-15"
+    },
+    {
+      "target": "获得首个Upwork任务",
+      "status": "pending",
+      "deadline": "2026-02-20"
+    },
+    {
+      "target": "稳定月收益 $200+",
+      "status": "pending",
+      "deadline": "2026-03-15"
+    }
+  ]
+}
